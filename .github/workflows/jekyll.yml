@@ -58,7 +58,8 @@ jobs:
         uses: actions/deploy-pages@v4
 
   test:
-    runs-on: ubuntu-latest
+    # Ubuntu 26.04's compiler can't build the commonmarker version github-pages locks.
+    runs-on: ubuntu-24.04
 
     steps:
       - uses: actions/checkout@v4
