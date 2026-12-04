@@ -92,7 +92,7 @@ After any non-trivial change, run through this before handing the change back:
 
 `_config.yml` sets the site metadata, `permalink: /:title/` (clean title-based URLs), `theme: minima`, and plugins `jekyll-feed` and `jekyll-sitemap`. If you add a plugin, add it both here and to the `Gemfile`.
 
-`Gemfile` uses `github-pages` (so local versions track what Pages builds with), plus `minima`, `jekyll-feed`, and `webrick`.
+`Gemfile` lists Jekyll 3.10 (the version GitHub Pages uses), `minima` and only the plugins the site needs. It deliberately avoids the `github-pages` bundle, which pulls in dozens of unused gems and their security alerts. `sass: style: compact` in `_config.yml` stands in for that bundle's default.
 
 ## Content conventions
 

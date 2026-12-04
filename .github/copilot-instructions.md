@@ -72,9 +72,12 @@ plugins:
 #### Gemfile
 ```ruby
 source "https://rubygems.org"
+gem "jekyll", "~> 3.10"
 gem "minima", "~> 2.0"
-gem "github-pages", group: :jekyll_plugins
-gem "jekyll-feed", "~> 0.11"
+gem "kramdown-parser-gfm", "~> 1.1"
+gem "jekyll-feed", "~> 0.11"      # plugins are in the :jekyll_plugins group
+gem "jekyll-seo-tag", "~> 2.8"
+gem "jekyll-sitemap", "~> 1.4"
 gem "webrick", "~> 1.8"
 ```
 
