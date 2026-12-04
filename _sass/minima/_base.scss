@@ -180,6 +180,8 @@ h6 {
  */
 a {
   color: var(--text-color);
+  // Shows on hover. Set here so that larger links, like post cards, can override it.
+  @include squircle($spacing-unit / 2);
 
   &:visited {
     color: var(--text-color);
@@ -189,7 +191,6 @@ a {
     color: var(--background-color);
     text-decoration: none;
     background-color: var(--transparent-brand-color);
-    border-radius: $spacing-unit / 2;
   }
   > code {
     text-decoration: none !important;
@@ -222,7 +223,7 @@ pre,
 code {
   color: var(--background-color);
   @include relative-font-size(0.9375);
-  border-radius: $spacing-unit / 2;
+  @include squircle($spacing-unit / 2);
   background-color: var(--transparent-brand-color);
 }
 

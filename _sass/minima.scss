@@ -2,8 +2,9 @@
 
 // Define defaults for each variable.
 
-$base-font-family: -apple-system, "Helvetica Neue", system-ui, sans-serif !default;
-  // system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif !default;
+// The system font: San Francisco on Apple devices. Safari knows it as
+// -apple-system and Chrome as system-ui, so both must precede any fallback.
+$base-font-family: -apple-system, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !default;
 $base-font-size: 14px !default;
 $light-font-weight: 100 !default;
 $base-font-weight: 400 !default;
@@ -118,6 +119,21 @@ $on-laptop: 800px !default;
 
 @mixin relative-font-size($ratio) {
   font-size: $base-font-size * $ratio;
+}
+
+// Rounded rectangles are squircles where the browser supports them. A squircle
+// hugs its corner more tightly than an arc, so it needs a larger radius to look
+// equally round. Circles (50% / 100%) stay circles.
+// $corner-scale makes every corner on the site rounder or sharper together.
+$corner-scale: 1.35 !default;
+
+@mixin squircle($radius) {
+  border-radius: $radius * $corner-scale;
+
+  @supports (corner-shape: squircle) {
+    border-radius: $radius * $corner-scale * 1.75;
+    corner-shape: squircle;
+  }
 }
 
 // Import partials.

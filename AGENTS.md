@@ -111,6 +111,7 @@ After any non-trivial change, run through this before handing the change back:
 ### Styling
 
 - Customisations live in `_sass/`; don't edit the Minima gem directly.
+- Round corners with `@include squircle(…)` rather than `border-radius`; `$corner-scale` in `_sass/minima.scss` adjusts them all.
 - Print styles are exercised by `tests/print-styles-test.js` — validate there after print-related tweaks.
 - Color-space assumptions are exercised by `tests/color-space-test.js`.
 
