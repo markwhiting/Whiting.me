@@ -1,0 +1,11 @@
+# Co-authors whose names stay in full on the printed CV. Every other co-author
+# prints as "F. Last" to save space (the web page always shows full names).
+# Matched case-insensitively against the family name.
+- Almaatouq
+- Bernstein
+- Cagan
+- Evans
+- Griffiths
+- LeDuc
+- Valentine
+- Watts

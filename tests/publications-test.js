@@ -90,10 +90,12 @@ async function main() {
   const expected = [...publications].sort((a, b) => b.year - a.year || b.month - a.month)
   assert.deepEqual(publications, expected, "BibTeX: descending year/month, blank month first")
 
+  // A CV section runs from its marker comment to the next one.
+  const cvSection = marker => cv.split(`<!-- ${marker} -->`)[1].split("<!-- ")[0]
   const sections = [
-    [cv.split("<!-- Patents -->")[1].split("<!-- Working papers -->")[0], pub => pub.type === "patent"],
-    [cv.split("<!-- Working papers -->")[1].split("<!-- Publications -->")[0], pub => pub.type === "unpublished"],
-    [published, pub => pub.type !== "patent" && pub.type !== "unpublished"]
+    [cvSection("Patents"), pub => pub.type === "patent"],
+    [cvSection("Working papers"), pub => pub.type === "unpublished"],
+    [cvSection("Publications"), pub => pub.type !== "patent" && pub.type !== "unpublished"]
   ]
   for (const [section, includes] of sections) {
     const expectedTitles = expected.filter(includes).map(pub => pub.title)

@@ -381,6 +381,34 @@ h6:hover > .heading-anchor,
   line-height: $base-line-height * $base-font-size * 1.1;
 }
 
+// Roles listed under their institution on the CV hang off a timeline, as on
+// LinkedIn: a dot per role joined by a thin rule.
+.roleLine {
+  position: relative;
+  margin-left: 0.3em;
+  padding-left: 1.2em;
+}
+
+// The rule runs from each role's dot down to the next role's dot, which is
+// drawn over its end.
+.role:not(:last-child) .roleLine::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.9em;
+  bottom: -1.1em;
+  border-left: 1px solid var(--grey-color-light);
+}
+
+.roleLine::before {
+  content: "";
+  position: absolute;
+  left: calc(0.5px - 0.25em);
+  top: 0.65em;
+  border: 0.25em solid var(--grey-color); // a border, not a background, so it prints
+  border-radius: 50%;
+}
+
 .light {
   font-weight: $light-font-weight;
   color: var(--text-color);
@@ -444,4 +472,78 @@ margin: $spacing-unit / 2;
   background: white;
   padding: $spacing-unit;
   @include squircle(1 * $spacing-unit);
+}
+
+// Every CV entry, from a one-line award to a paper, is followed by the same gap.
+$entry-gap: 2 * $spacing-unit;
+
+table.clean .entry {
+  > tr:last-child > td {
+    padding-bottom: $entry-gap;
+  }
+
+  p {
+    padding-bottom: 0;
+  }
+}
+
+// Print text is smaller, so scale its line spacing and gaps to match.
+@media print {
+  table.clean .small {
+    line-height: inherit;
+  }
+
+  table.clean .entry > tr:last-child > td {
+    padding-bottom: $entry-gap * 0.8;
+  }
+}
+
+// Hovering a CV line tints everything that belongs to it, so it is easy to see
+// what goes together. Only one thing lights up at a time: an entry, one role of
+// an institution, or (from the institution's own line) the whole institution.
+// The tint sits behind the text, so nothing moves.
+@media screen and (hover: hover) {
+  $outset: 1.5 * $spacing-unit;
+
+  table.clean tr,
+  .role {
+    position: relative;
+    z-index: 0;
+  }
+
+  // A row's tint hangs off its last cell but fills the row: generated content
+  // directly in a <tr> gets a cell of its own, which skews the columns.
+  table.clean tr:not(:has(h2)) > td:last-child::before,
+  .role::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    right: -$outset;
+    bottom: 0;
+    left: -$outset;
+    @include squircle(1.5 * $spacing-unit);
+    background-color: var(--very-transparent-brand-color);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease-out;
+  }
+
+  // The gap after an entry isn't part of it.
+  table.clean .entry > tr:last-child > td:last-child::before {
+    bottom: $entry-gap;
+  }
+
+  table.clean tr:not(:has(h2)):hover:not(:has(.role:hover)) > td:last-child::before,
+  .role:hover::before {
+    opacity: 0.4;
+    transition-duration: 0.1s;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    table.clean td::before,
+    .role::before {
+      transition: none !important;
+    }
+  }
 }

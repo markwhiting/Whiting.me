@@ -1,0 +1,34 @@
+{%- comment -%}
+  Author list for a publication. Accepts BibTeX-style "Last, First and ..." or
+  semicolon-separated names. Mark is bold. In print, co-authors not listed in
+  _data/key_collaborators.yml shorten to "F. Last".
+{%- endcomment -%}
+{%- assign keyFamilies = site.data.key_collaborators | join: "|" | downcase | split: "|" -%}
+{%- assign authors = include.authors | replace: " and ", "; " | split: ";" -%}
+{%- for rawAuthor in authors -%}
+{%- assign author = rawAuthor | strip -%}
+{%- if forloop.first -%}{% elsif forloop.last %} & {% else %}, {% endif -%}
+{%- if author contains "," -%}
+{%- assign nameParts = author | split: "," -%}
+{%- assign family = nameParts[0] | strip -%}
+{%- assign given = nameParts[1] | strip -%}
+{%- else -%}
+{%- assign nameParts = author | split: " " -%}
+{%- assign family = nameParts.last -%}
+{%- assign given = nameParts | pop | join: " " -%}
+{%- endif -%}
+{%- assign fullName = given | append: " " | append: family | strip -%}
+{%- assign familyKey = family | downcase -%}
+{%- assign leadingWord = author | split: " " | first -%}
+{%- assign shortName = fullName -%}
+{%- if given != "" and leadingWord != "The" -%}
+{%- unless keyFamilies contains familyKey -%}
+{%- assign shortName = given | slice: 0 | append: ". " | append: family -%}
+{%- endunless -%}
+{%- endif -%}
+{%- if author contains "Whiting" and author contains "Mark" -%}<strong>{{ fullName }}</strong>
+{%- elsif shortName != fullName -%}<span class="noPrint">{{ fullName }}</span><span class="onlyPrint">{{ shortName }}</span>
+{%- else -%}{{ fullName }}
+{%- endif -%}
+{%- if forloop.last -%}<br>{%- endif -%}
+{%- endfor -%}

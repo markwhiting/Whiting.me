@@ -1,0 +1,70 @@
+{%- comment -%}
+  CV sections from _data/CV.csv for the comma-separated `types`: one section per
+  type, or a single section combining them all if a `title` is given. Within a
+  section, rows sharing an institutionFull are consolidated: the institution,
+  dated across all of its roles, then each role (most recent first) on a timeline
+  beneath it: title, dates, notes. Each institution is its own <tbody> so print
+  keeps it on one page; a section heading shares the <tbody> of its first
+  institution so it never ends a page alone.
+{%- endcomment -%}
+{%- assign experienceTypes = include.types | split: ", " -%}
+{%- assign experienceTitles = include.title | default: include.types | split: ", " -%}
+{%- for experienceTitle in experienceTitles -%}
+{%- assign experienceSet = "" | split: "," -%}
+{%- for experienceType in experienceTypes -%}
+{%- if include.title or experienceType == experienceTitle -%}
+{%- assign typeSet = site.data.CV | where:"include","TRUE" | where:"type", experienceType -%}
+{%- assign experienceSet = experienceSet | concat: typeSet -%}
+{%- endif -%}
+{%- endfor -%}
+{%- assign experienceSet = experienceSet | sort: "dateStart" | reverse -%}
+{%- if experienceSet.size > 0 %}
+<tbody class="entry">
+<tr>
+  <td colspan="2">
+    <h2 class="section">{{ experienceTitle }}</h2>
+  </td>
+</tr>
+{%- assign institutions = experienceSet | group_by: "institutionFull" -%}
+{%- for institution in institutions -%}
+{%- assign items = institution.items -%}
+{%- assign lead = items.first -%}
+{%- assign earliest = items.last -%}
+{%- assign ongoing = items | where_exp: "item", "item.dateEnd == nil" -%}
+{%- if ongoing.size > 0 -%}{%- assign spanEnd = nil -%}{%- else -%}{%- assign spanEnd = items | sort: "dateEnd" | map: "dateEnd" | last -%}{%- endif -%}
+{%- assign institutionNotes = items | map: "institutionNotes" | compact | first -%}
+{%- unless forloop.first %}
+</tbody>
+<tbody class="entry">
+{%- endunless %}
+<tr>
+  <td class="left light small">
+    {% include cv-dates.html start=earliest.dateStart end=spanEnd %}
+  </td>
+  <td class="row">
+    {% if items.size == 1 and lead.position %}{% include cv-role.html experience=lead %} at {% endif -%}
+    {% if lead.institutionURL %}<a href="{{ lead.institutionURL }}">{% endif %}<strong>{{ lead.institutionFull }}</strong>{% if lead.institutionURL %}</a>{% endif %}
+    {%- if lead.institutionShort %} <span class="smallCaps">({{ lead.institutionShort }})</span>{% endif %}
+    {%- if institutionNotes %} <span class="light note">{{ institutionNotes | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endif %}
+    {%- if items.size == 1 -%}
+    {%- if lead.notes %} <span class="light note">{{ lead.notes | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endif %}
+    {%- else -%}
+    {%- for item in items -%}
+    {%- comment -%}A role with its own link (e.g. a specific grant) links its position.{%- endcomment -%}
+    {%- assign itemURL = nil -%}{%- if item.institutionURL != lead.institutionURL -%}{%- assign itemURL = item.institutionURL -%}{%- endif %}
+    <div class="role">
+      <div class="roleLine">
+        {% include cv-role.html experience=item url=itemURL %}
+        <span class="light small">{% include cv-dates.html start=item.dateStart end=item.dateEnd %}</span>
+        {%- if item.notes %}
+        <span class="light note">{{ item.notes | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endif %}
+      </div>
+    </div>
+    {%- endfor -%}
+    {%- endif %}
+  </td>
+</tr>
+{%- endfor %}
+</tbody>
+{%- endif -%}
+{%- endfor -%}

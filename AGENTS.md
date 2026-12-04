@@ -40,6 +40,7 @@ npm run test:urls        # url-collision-test.js
 npm run test:basic       # basic-test.js
 npm run test:footer      # footer-test.js
 npm run test:cv          # cv-test.js
+npm run test:cv-layout   # cv-layout-test.js
 npm run test:print       # print-styles-test.js
 npm run test:colors      # color-space-test.js
 ```
@@ -120,8 +121,12 @@ After any non-trivial change, run through this before handing the change back:
 The CV template renders each row as:
 
 ```
-{position} [in {focus}] at {institutionFull} ({institutionShort}) {notes}
+{position} [in {department}] [in {focus}] at {institutionFull} ({institutionShort}) {notes}
 ```
+
+Emphasis is systematic: the position, the `department` and `institutionFull` are bold. The whole department is bold unless part of it is marked with `**…**` in the data, in which case only that part is (e.g. `[the **Wharton** School](…)`).
+
+`Employment` and `Education` rows appear together in one Experience section; every other `type` is its own section. Within a section, rows that share an `institutionFull` are consolidated: the institution once, dated across all its roles, then each role (most recent first) on a timeline beneath it: title, its own dates, then notes. A role whose `institutionURL` differs from the institution's links its position. Keep `institutionFull` spelled identically across rows that belong together.
 
 **`institutionFull` is always the host/parent body** — the organisation or conference that is ultimately responsible for the event. Specific event details belong in `position` or `focus`, never in `institutionFull`.
 
@@ -129,7 +134,7 @@ The CV template renders each row as:
 
 | Case | position | focus | institutionFull | institutionShort | notes |
 |---|---|---|---|---|---|
-| Simple role at an org | `Senior Scientist` | — | `University of Pennsylvania` | `U Penn` | extra detail |
+| Simple role at an org | `Senior Scientist` | — | `University of Pennsylvania` | `Penn` | extra detail |
 | Role at a sub-event of a conference | `Panelist at AAAI 2025 Workshop on A Translational Institute for Knowledge Axiomatization` | — | `The 39th Annual AAAI Conference on Artificial Intelligence` | `AAAI` | — |
 | Role within a track at a conference | `Doctoral Colloquium Mentor` | — | `AAAI Conference on Human Computation and Crowdsourcing` | `HCOMP` | — |
 | Role in a specific chapter/sub-group | `Participant` | `the Duke chapter` | `Summer Institute in Computational Social Science` | `SICSS` | — |
@@ -139,11 +144,15 @@ The CV template renders each row as:
 
 - **Never put a workshop or sub-event name as `institutionFull`.** Put it in `position` instead (e.g. `Panelist at [Workshop Name]`).
 - **`institutionShort` is the abbreviation of `institutionFull`** (the host), never of the sub-event or workshop. Never include the year (use `AAAI`, not `AAAI-25`).
+- **`institutionNotes`** is a short fact about the institution itself rather than a role (e.g. `acquired by [Arcfront](…)`), shown after its name. Set it on one row of the institution.
+- **`department`** is the academic unit — the department or school (e.g. `Mechanical Engineering`, `[the **Wharton** School](…) & [**Engineering**](…)`). It is rendered bold (or only its `**…**` part), so use it for the unit of study rather than offices or programmes (those go in `notes`). Spell unit names out; don't abbreviate (`Computer and Information Science`, not `CIS`).
 - **`focus`** is only for a sub-track/chapter/specialisation within the institution (rendered as `in {focus}`).
 - **`notes`** is for extra location or context that doesn't fit the main pattern (e.g. `at Stanford University`). Don't use it to re-state the institution or workshop.
 - **Date range:** if `dateStart` and `dateEnd` are in the same calendar year, only that year shows. If `dateEnd` is empty, an arrow (`→`) indicates ongoing. For one-off events, set `dateEnd = dateStart` to avoid the arrow.
 
-After editing `CV.csv`, run `npm run test:cv` against a running dev server.
+On the printed CV, publication co-authors shorten to "F. Last" to save space; Mark and the family names listed in `_data/key_collaborators.yml` stay in full. The web page always shows full names.
+
+After editing `CV.csv`, run `npm run test:cv` and `npm run test:cv-layout` against a running dev server.
 
 ## CI/CD
 

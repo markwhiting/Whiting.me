@@ -1,0 +1,6 @@
+{%- comment -%}
+  A CV department (Markdown). The whole name is bold unless the data marks the
+  distinctive part with **…**, e.g. "[the **Wharton** School](…)".
+{%- endcomment -%}
+{%- assign departmentHTML = include.department | markdownify | remove: '<p>' | remove: '</p>' | strip -%}
+{%- if departmentHTML contains "<strong>" -%}{{ departmentHTML }}{%- else -%}<strong>{{ departmentHTML }}</strong>{%- endif -%}

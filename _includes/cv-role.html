@@ -1,0 +1,9 @@
+{%- comment -%}
+  "{position} [in {department}] [in {focus}]" for one CV.csv row. The role and
+  the department are bold (as is the institution, added by the caller).
+  url links the position.
+{%- endcomment -%}
+{%- assign e = include.experience -%}
+<strong>{% if include.url %}<a href="{{ include.url }}">{{ e.position }}</a>{% else %}{{ e.position }}{% endif %}</strong>
+{%- if e.department %} in {% include cv-department.html department=e.department %}{% endif -%}
+{%- if e.focus %} in {{ e.focus | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% endif -%}

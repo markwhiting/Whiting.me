@@ -1,0 +1,10 @@
+{%- comment -%}
+  A CV date span: "2019" when start and end share a year, "2022–24" for a
+  closed range, and "2025→" when there is no end date.
+{%- endcomment -%}
+{%- assign cvStartYear = include.start | date: "%Y" -%}
+{%- assign cvEndYear = include.end | date: "%Y" -%}
+{{- cvStartYear -}}
+{%- if cvStartYear != cvEndYear -%}
+{%- if include.end -%}–{{ include.end | date: "%y" }}{%- else -%}→{%- endif -%}
+{%- endif -%}

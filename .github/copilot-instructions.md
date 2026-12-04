@@ -83,8 +83,12 @@ gem "webrick", "~> 1.8"
 The CV template renders each row as:
 
 ```
-{position} [in {focus}] at {institutionFull} ({institutionShort}) {notes}
+{position} [in {department}] [in {focus}] at {institutionFull} ({institutionShort}) {notes}
 ```
+
+Emphasis is systematic: the position, the `department` and `institutionFull` are bold. The whole department is bold unless part of it is marked with `**…**` in the data, in which case only that part is (e.g. `[the **Wharton** School](…)`).
+
+`Employment` and `Education` rows appear together in one Experience section; every other `type` is its own section. Within a section, rows that share an `institutionFull` are consolidated: the institution once, dated across all its roles, then each role (most recent first) on a timeline beneath it: title, its own dates, then notes. A role whose `institutionURL` differs from the institution's links its position. Keep `institutionFull` spelled identically across rows that belong together.
 
 The **institutionFull is always the host/parent body** — the organisation or conference that is ultimately responsible for the event. Specific event details belong in **position** or **focus**, never in institutionFull.
 
@@ -92,7 +96,7 @@ The **institutionFull is always the host/parent body** — the organisation or c
 
 | Case | position | focus | institutionFull | institutionShort | notes |
 |---|---|---|---|---|---|
-| Simple role at an org | `Senior Scientist` | — | `University of Pennsylvania` | `U Penn` | extra detail |
+| Simple role at an org | `Senior Scientist` | — | `University of Pennsylvania` | `Penn` | extra detail |
 | Role at a sub-event of a conference | `Panelist at AAAI 2025 Workshop on A Translational Institute for Knowledge Axiomatization` | — | `The 39th Annual AAAI Conference on Artificial Intelligence` | `AAAI` | — |
 | Role within a track at a conference | `Doctoral Colloquium Mentor` | — | `AAAI Conference on Human Computation and Crowdsourcing` | `HCOMP` | — |
 | Role in a specific chapter/sub-group | `Participant` | `the Duke chapter` | `Summer Institute in Computational Social Science` | `SICSS` | — |
@@ -101,6 +105,8 @@ The **institutionFull is always the host/parent body** — the organisation or c
 #### Key rules
 - **Never put a workshop or sub-event name as institutionFull.** Put it in position instead (e.g. `Panelist at [Workshop Name]`).
 - **institutionShort is the abbreviation of institutionFull** (the host), never the abbreviation of the sub-event or workshop. Never include the year in the short name (use `AAAI` not `AAAI-25`).
+- **`institutionNotes`** is a short fact about the institution itself rather than a role (e.g. `acquired by [Arcfront](…)`), shown after its name. Set it on one row of the institution.
+- **`department`** is the academic unit — the department or school (e.g. `Mechanical Engineering`, `[the **Wharton** School](…) & [**Engineering**](…)`). It is rendered bold (or only its `**…**` part), so use it for the unit of study rather than offices or programmes (those go in `notes`). Spell unit names out; don't abbreviate (`Computer and Information Science`, not `CIS`).
 - **focus** is only used for a sub-track/chapter/specialisation within the institution (rendered as `in {focus}`).
 - **notes** is for additional location or context that doesn't fit the main pattern (e.g. `at Stanford University`). Don't use it to re-state the institution or workshop.
 - **Date range**: if both dateStart and dateEnd are in the same calendar year, only that year is shown. If dateEnd is empty, an arrow (→) appears indicating ongoing. Set dateEnd = dateStart for one-off events to avoid the arrow.
