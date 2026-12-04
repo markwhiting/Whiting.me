@@ -2,7 +2,7 @@
 layout: post
 title: "How well can social scientists predict society?"
 categories: forecasting societal change meta-science Penn
-image: forecasting.png
+image: /assets/forecasting.png
 ---
 
 One way to ask whether a theory is any good is to ask what it predicts. During COVID, a large group of social scientists ran a forecasting tournament to find out — teams competed to predict near-term changes in societal outcomes like mood, polarization, political ideology, discrimination, and life satisfaction, using whatever theoretical apparatus they wanted.

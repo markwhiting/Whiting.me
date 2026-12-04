@@ -2,7 +2,7 @@
 layout: post
 title: "Running experiments at scale"
 categories: Empirica infrastructure virtual lab MIT Penn
-image: empirica.png
+image: /assets/empirica.png
 ---
 
 Most of the empirical work I do with collaborators needs infrastructure that doesn't really exist off the shelf. Running a single behavioral experiment with a handful of people is well supported; running thousands of them, each with groups of participants interacting in real time, is not.

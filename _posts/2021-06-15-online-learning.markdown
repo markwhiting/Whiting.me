@@ -2,7 +2,7 @@
 layout: post
 title: "Online learning at scale"
 categories: MOOCs peer assessment online learning
-image: online-learning.png
+image: /assets/online-learning.png
 ---
 
 Massive open online courses promised education at a scale that in-person teaching can't reach, but the instructor–student ratio that works in a seminar doesn't survive the jump to tens of thousands of learners. So much of what makes a class work — feedback, discussion, a sense that anyone is paying attention — has to be reconstructed out of what the learners themselves do for each other.

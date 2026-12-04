@@ -5,7 +5,7 @@ description: Use when creating, updating, or regenerating a cover figure for a b
 
 # Post figure pipeline
 
-The final artifact for each post is a 1024×1024 PNG with a **fully transparent** background, stored in `assets/<slug>.png`, and referenced from the post's front matter as `image: <slug>.png`. The source-of-truth is the SVG in `assets/<slug>.svg` — the PNG is just a rasterization of it. Commit both.
+The final artifact for each post is a 1024×1024 PNG with a **fully transparent** background, stored in `assets/<slug>.png`, and referenced from the post's front matter as `image: /assets/<slug>.png`. The source-of-truth is the SVG in `assets/<slug>.svg` — the PNG is just a rasterization of it. Commit both.
 
 The site style is minimal, iconographic, flat-color, a bit playful, never photorealistic. A good figure is a **small number of confident shapes** (usually 5–15 paths), using 2–4 colors from the palette. The full style spec is in `references/style.md` — read it before running the pipeline.
 

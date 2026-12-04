@@ -2,7 +2,7 @@
 layout: post
 title: "Common sense, machines, and what they don't know"
 categories: commonsense LLMs AI knowledge Penn
-image: common-sense-llms.png
+image: /assets/common-sense-llms.png
 ---
 
 The [framework we introduced](/2024/01/16/Quantifying-common-sense.html) for quantifying common sense was built around people — individuals rating claims, and the structure of agreement across a population. The obvious next question is what happens when the raters aren't human.
