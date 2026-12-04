@@ -17,8 +17,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Builds on macOS so the CV PDF is printed with the fonts the CV is styled
+  # with, matching printing it from a Mac.
   build:
-    runs-on: ubuntu-latest
+    runs-on: macos-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -37,6 +39,9 @@ jobs:
         run: bundle exec jekyll build --future
         env:
           JEKYLL_ENV: production
+
+      - name: Print CV to PDF
+        run: .github/scripts/cv-pdf.sh _site
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

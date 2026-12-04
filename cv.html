@@ -4,7 +4,9 @@ title: CV 🎓
 permalink: /cv
 ---
 
-<h1>Curriculum Vitae</h1>
+{%- comment -%}Named for the month it was built; .github/scripts/cv-pdf.sh prints the PDF to this link.{%- endcomment -%}
+{%- capture cvPdf -%}Whiting CV ({{ site.time | date: "%B %Y" }}).pdf{%- endcapture -%}
+<h1>Curriculum Vitae<span class="light small right noPrint"><a data-cv-pdf href="/{{ cvPdf | uri_escape }}">PDF</a></span></h1>
 
 <!-- Set up date format -->
 {%- assign yearFull = site.minima.date_format | default: "%Y" -%}

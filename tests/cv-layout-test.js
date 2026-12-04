@@ -88,6 +88,8 @@ async function main() {
   assert(cv.includes('<span class="onlyPrint">A. van Loon</span>'), "Surname particles are kept")
   console.log("PASS: print-only author initials")
 
+  assert(/<a data-cv-pdf href="\/Whiting%20CV%20\([A-Z][a-z]+%20\d{4}\)\.pdf"/.test(cv),
+    "CV links its PDF, named for the build month (printed in CI by .github/scripts/cv-pdf.sh)")
   assert(/@bottom-right\s*\{[^}]*counter\(page\)/.test(css), "Printed pages are numbered")
   console.log("PASS: printed pages are numbered")
 }

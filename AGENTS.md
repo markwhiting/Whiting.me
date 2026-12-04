@@ -162,6 +162,7 @@ After editing `CV.csv`, run `npm run test:cv` and `npm run test:cv-layout` again
 - Build command: `bundle exec jekyll build --future` (note `--future` — scheduled future-dated posts are included).
 - Deploy: `actions/deploy-pages@v4` to GitHub Pages.
 - Jobs: **build**, **deploy**, **test**.
+- **build** runs on macOS (for the fonts the CV is styled with). After Jekyll, `.github/scripts/cv-pdf.sh` prints `/cv` with headless Chrome to the file the CV page's PDF link (`data-cv-pdf`) names — `Whiting CV (<Month> <Year>).pdf`, from the build date — so the link and the PDF always come from the same build. Preview locally with `bundle exec jekyll build && .github/scripts/cv-pdf.sh _site /tmp/cv.pdf`.
 
 If something builds locally but fails in CI, first check the Ruby/bundler versions and whether a gem is missing from the `Gemfile` (local `vendor/bundle` can hide that).
 
