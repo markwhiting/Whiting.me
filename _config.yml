@@ -31,6 +31,8 @@ permalink: /:title/
 # Build settings
 markdown: kramdown
 theme: minima
+sass:
+  style: compact
 plugins:
   - jekyll-feed
   - jekyll-sitemap

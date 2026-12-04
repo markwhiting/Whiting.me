@@ -58,7 +58,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
   test:
-    # Ubuntu 26.04's compiler can't build the commonmarker version github-pages locks.
+    # Pinned so that a runner upgrade can't break compiling native gems.
     runs-on: ubuntu-24.04
 
     steps:
