@@ -451,6 +451,7 @@ h2 {
 
 .altmetric *{
 border-radius: 100%;
+corner-shape: round; // links are squircles by default
 background-image: radial-gradient(inherit 10%, transparent 100%);
 @media (prefers-color-scheme: dark) {
     background-image: radial-gradient(var(--light) 10%, transparent 100%);
