@@ -20,7 +20,7 @@ function get(path) {
   })
 }
 
-const text = html => html.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim()
+const text = html => html.split(/<[^>]+>/).join("").replace(/\s+/g, " ").trim()
 
 async function main() {
   const home = await get("/")
