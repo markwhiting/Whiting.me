@@ -2,7 +2,7 @@
 layout: post
 title: "COVID dashboards"
 categories: COVID-19 dashboard observable data visualization Penn
-image: COVID dahsboard.jpg
+image: /assets/COVID dahsboard.jpg
 ---
 
 Together with [Duncan Watts](https://css.seas.upenn.edu/people/duncan-watts/) and others on the team at the [CSSLab](https://css.seas.upenn.edu) at Penn, and in conjunction with the city of Philadelphia, we built a collection of interactive data dashboards that visually summarize human mobility patterns over time and space for a number of cities, starting with Philadelphia, along with highlighting potentially relevant demographic correlates. The dashboards are available at [covid.seas.upenn.edu](https://covid.seas.upenn.edu).

@@ -2,7 +2,7 @@
 layout: post
 title: "Quantifying common sense"
 categories: commonsense experiments meta-scientific methods Penn
-image: commonsense.png
+image: /assets/commonsense.png
 ---
 
 Common sense is one of those ideas that everyone appeals to and no one agrees on. It's supposedly universal, but it's also regularly invoked to complain that other people don't have any. That tension — universal in principle, contested in practice — is actually measurable, if you're careful about what you count.

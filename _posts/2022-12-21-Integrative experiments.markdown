@@ -2,7 +2,7 @@
 layout: post
 title: "Integrative experiments"
 categories: integrative experiments meta-scientific methods Penn MIT
-image: integrative experiments.png
+image: /assets/integrative experiments.png
 ---
 
 The dominant way we run experiments in social and behavioral science — one experiment at a time, each treated as a test of a theory assumed to generalize — has a serious problem. The integration across experiments that is supposed to happen in the published record largely doesn't, and the recent push for more reliable single findings doesn't fix it. You can do every individual experiment perfectly well and still not end up with a cumulative theory.

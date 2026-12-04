@@ -2,7 +2,7 @@
 layout: post
 title: "Team fracture"
 categories: fracture teams Stanford study CSCW
-image: fracture.png
+image: /assets/fracture.png
 ---
 
 While at [Stanford](https://hci.stanford.edu), [Michael Bernstein](https://hci.stanford.edu/msb/) and I, with the help of many great undergrads, designed an experiment to study the consistency of team fracture, a notion we defined as a loss of team viability so severe that the team no longer wants to work together <a class="button smallCaps" href="https://hci.stanford.edu/publications/2019/fracture/fracture-cscw2019.pdf">CSCW'19</a>.

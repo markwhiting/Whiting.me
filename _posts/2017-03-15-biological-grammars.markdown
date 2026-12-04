@@ -2,7 +2,7 @@
 layout: post
 title: "Grammars in biology and medicine"
 categories: grammar induction biology medicine CMU
-image: biological-grammars.png
+image: /assets/biological-grammars.png
 ---
 
 The grammar induction approach I developed in my PhD <a class="button smallCaps" href="http://doi.org/10.1017/S0890060417000464">AI EDAM</a> was motivated by design, but the underlying problem — recovering structure from noisy examples of complex artifacts — is not specific to things humans make. Working with [Phil LeDuc](https://www.meche.engineering.cmu.edu/directory/bios/leduc-philip.html) and [Jonathan Cagan](https://www.meche.engineering.cmu.edu/directory/bios/cagan-jonathan.html) at [CMU](https://cmu.edu), we extended the method to biological systems, where rules are implicit, numerous, and very noisy <a class="button smallCaps" href="https://doi.org/10.1096/fasebj.31.1_supplement.927.5">FASEB'17</a>.

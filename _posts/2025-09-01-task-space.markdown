@@ -2,7 +2,7 @@
 layout: post
 title: "A task space for team research"
 categories: teams tasks integrative framework Penn MIT
-image: task-space.png
+image: /assets/task-space.png
 ---
 
 Teams research is fragmented. Every discipline that studies groups — organizational behavior, social psychology, HCI, economics, operations — has its own favorite tasks: brainstorming, jury deliberation, prisoner's dilemma, hidden profile, creative writing prompts, estimation games. Results on these tasks rarely talk to each other, and it's genuinely hard to tell whether that's because the findings conflict or because the tasks do. This problem extends beyond teh task to how tasks are operationalized and how experiments are parameterized and measured.

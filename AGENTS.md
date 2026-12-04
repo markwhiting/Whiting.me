@@ -41,6 +41,7 @@ npm run test:basic       # basic-test.js
 npm run test:footer      # footer-test.js
 npm run test:cv          # cv-test.js
 npm run test:cv-layout   # cv-layout-test.js
+npm run test:previews    # previews-test.js
 npm run test:print       # print-styles-test.js
 npm run test:colors      # color-space-test.js
 ```
@@ -100,6 +101,7 @@ After any non-trivial change, run through this before handing the change back:
 
 - Live in `_posts/` and must be named `YYYY-MM-DD-title.markdown`.
 - Require YAML front matter with at least `title`, `date`, and `categories`.
+- A post's `image` is its full path (`/assets/<name>.png`); it is used on the homepage and in link previews.
 - Final URL is `/:title/` (set globally), so keep the slug portion unique and URL-safe.
 - When adding a post, consider running `npm run test:urls` to catch collisions with existing pages.
 

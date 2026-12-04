@@ -2,7 +2,7 @@
 layout: post
 title: "AI hasn't fixed teamwork"
 categories: AI teams collaboration longitudinal
-image: ai-and-teamwork.png
+image: /assets/ai-and-teamwork.png
 ---
 
 Every wave of productivity technology arrives with a promise that it will finally make teamwork better. Generative AI is the current one, and perhaps the last one.

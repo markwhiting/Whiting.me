@@ -2,7 +2,7 @@
 layout: post
 title: "Ambiguity online"
 categories: online communication nonverbal deepfakes Stanford
-image: online-ambiguity.png
+image: /assets/online-ambiguity.png
 ---
 
 Face-to-face, a huge amount of what we communicate is nonverbal — a pause, a glance, a shrug. Online, most of that channel disappears, and the little that remains gets compressed into things like read receipts, likes, profile changes, and emoji. These signals are easy to produce and easy to misread.
