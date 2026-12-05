@@ -40,7 +40,7 @@ async function main() {
   const rows = cv.match(/<tr[ >][\s\S]*?<\/tr>/g)
   const group = url => {
     const matches = rows.filter(row => row.includes(`<a href="${url}"><strong>`))
-    const [heading, ...roles] = matches[0].split('<div class="role">').map(text)
+    const [heading, ...roles] = matches[0].split(/<div class="role"[^>]*>/).map(text)
     return { count: matches.length, heading, roles }
   }
   const pareto = group("https://pareto.ai")
