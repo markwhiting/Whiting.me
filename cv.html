@@ -45,9 +45,9 @@ permalink: /cv
   <tbody class="entry">{%- endif -%}{%- assign entryOpen = true -%}
   <tr>
     {% if pub.year != "Upcoming" %}
-    <td class="left light smallCaps noPrint">{%- if forloop.first -%}{{pub.year}}{% endif %}</td>
+    <td class="left light smallCaps noPrint" data-year="{{pub.year}}">{%- if forloop.first -%}{{pub.year}}{% endif %}</td>
     {% else %}
-    <td class="left light smallCaps">{%- if forloop.first -%}{{pub.year}}{% endif %}</td>
+    <td class="left light smallCaps" data-year="{{pub.year}}">{%- if forloop.first -%}{{pub.year}}{% endif %}</td>
     {% endif %}
     <td colspan="2">
       {% if pub.doi %} <div class='altmetric-embed right noPrint altmetric' data-badge-type='donut'
@@ -86,9 +86,9 @@ permalink: /cv
   <tbody class="entry">{%- endif -%}{%- assign entryOpen = true -%}
   <tr>
     {% if pub.year != "Upcoming" %}
-    <td class="left light smallCaps noPrint">{%- if forloop.first -%}{{pub.year}}{% endif %}</td>
+    <td class="left light smallCaps noPrint" data-year="{{pub.year}}">{%- if forloop.first -%}{{pub.year}}{% endif %}</td>
     {% else %}
-    <td class="left light smallCaps">{%- if forloop.first -%}{{pub.year}}{% endif %}</td>
+    <td class="left light smallCaps" data-year="{{pub.year}}">{%- if forloop.first -%}{{pub.year}}{% endif %}</td>
     {% endif %}
     <td colspan="2">
       <strong class=""><span class="noPrint"></span>{%- if pub.url-%}<a href="{{pub.url}}">{% elsif pub.doi %}<a
@@ -135,9 +135,9 @@ permalink: /cv
   <tbody class="entry">{%- endif -%}{%- assign entryOpen = true -%}
   <tr>
     {% if pub.year != "Upcoming" %}
-    <td class="left light smallCaps noPrint">{%- if forloop.first -%}{{pub.year}}{% endif %}</td>
+    <td class="left light smallCaps noPrint" data-year="{{pub.year}}">{%- if forloop.first -%}{{pub.year}}{% endif %}</td>
     {% else %}
-    <td class="left light smallCaps">{%- if forloop.first -%}{{pub.year}}{% endif %}</td>
+    <td class="left light smallCaps" data-year="{{pub.year}}">{%- if forloop.first -%}{{pub.year}}{% endif %}</td>
     {% endif %}
     <td colspan="2">
       {% if pub.doi %} <div class='altmetric-embed right noPrint altmetric' data-badge-type='donut'

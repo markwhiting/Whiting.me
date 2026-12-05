@@ -52,10 +52,11 @@
     {%- for item in items -%}
     {%- comment -%}A role with its own link (e.g. a specific grant) links its position.{%- endcomment -%}
     {%- assign itemURL = nil -%}{%- if item.institutionURL != lead.institutionURL -%}{%- assign itemURL = item.institutionURL -%}{%- endif %}
-    <div class="role">
+    {%- capture roleDates -%}{% include cv-dates.html start=item.dateStart end=item.dateEnd %}{%- endcapture %}
+    <div class="role" data-dates="{{ roleDates }}">
       <div class="roleLine">
         {% include cv-role.html experience=item url=itemURL %}
-        <span class="light small">{% include cv-dates.html start=item.dateStart end=item.dateEnd %}</span>
+        <span class="light small">{{ roleDates }}</span>
         {%- if item.notes %}
         <span class="light note">{{ item.notes | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endif %}
       </div>

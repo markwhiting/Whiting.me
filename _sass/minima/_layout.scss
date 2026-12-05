@@ -449,22 +449,36 @@ h2 {
   @include relative-font-size(1.2);
 }
 
-.altmetric *{
-border-radius: 100%;
-corner-shape: round; // links are squircles by default
-background-image: radial-gradient(inherit 10%, transparent 100%);
-@media (prefers-color-scheme: dark) {
+// The hover tint on CV lines (below) extends this far past the text.
+$cv-tint-outset: 1.5 * $spacing-unit;
+
+// Altmetric badges: a circle with a ring that fills in on hover.
+$altmetric-size: 9 * $spacing-unit;
+$altmetric-ring: $spacing-unit / 2;
+
+// A badge sits in its entry's top-right corner, as far inside the tint's top
+// edge as the tint extends past the text on the right, so the tint's corner
+// can curve around it.
+.altmetric {
+  margin: ($cv-tint-outset - $altmetric-ring) (-$altmetric-ring) 0 0;
+}
+
+.altmetric * {
+  border-radius: 100%;
+  corner-shape: round; // links are squircles by default
+  background-image: radial-gradient(inherit 10%, transparent 100%);
+  @media (prefers-color-scheme: dark) {
     background-image: radial-gradient(var(--light) 10%, transparent 100%);
   }
-width: $spacing-unit * 9;
-height: $spacing-unit * 9;
-margin: $spacing-unit / 2;
+  width: $altmetric-size;
+  height: $altmetric-size;
+  margin: $altmetric-ring;
 }
 
 .altmetric a:hover {
   border-radius: 100%;
   margin: 0;
-  padding: $spacing-unit / 2;
+  padding: $altmetric-ring;
   background-image: none;
   background-color: var(--brand-color);
 }
@@ -502,9 +516,17 @@ table.clean .entry {
 // Hovering a CV line tints everything that belongs to it, so it is easy to see
 // what goes together. Only one thing lights up at a time: an entry, one role of
 // an institution, or (from the institution's own line) the whole institution.
-// The tint sits behind the text, so nothing moves.
+// The tint spans the date column, and every tinted line shows its date there,
+// even a paper that shares its year with the one above or a role whose dates
+// are otherwise only beside its title. The tint sits behind the text, so
+// nothing moves.
 @media screen and (hover: hover) {
-  $outset: 1.5 * $spacing-unit;
+  $outset: $cv-tint-outset;
+  $date-column: 3.5rem; // fixed, so a role's tint can reach back across it
+
+  table.clean td.left {
+    width: $date-column;
+  }
 
   table.clean tr,
   .role {
@@ -530,9 +552,19 @@ table.clean .entry {
     transition: opacity 0.25s ease-out;
   }
 
+  .role::before {
+    left: calc(-#{$date-column} - #{$visual-space} - #{$outset});
+  }
+
   // The gap after an entry isn't part of it.
   table.clean .entry > tr:last-child > td:last-child::before {
     bottom: $entry-gap;
+  }
+
+  // Around an Altmetric badge the corner is a circle centred on the badge.
+  table.clean tr:has(.altmetric img) > td:last-child::before {
+    border-top-right-radius: $altmetric-size / 2 + $outset;
+    corner-top-right-shape: round;
   }
 
   table.clean tr:not(:has(h2)):hover:not(:has(.role:hover)) > td:last-child::before,
@@ -541,9 +573,32 @@ table.clean .entry {
     transition-duration: 0.1s;
   }
 
+  table.clean tr:hover:not(:has(.role:hover)) > td.left:empty::after {
+    content: attr(data-year);
+  }
+
+  .role::after {
+    content: attr(data-dates);
+    position: absolute;
+    top: 0;
+    right: calc(100% + #{$visual-space});
+    font-size: $small-font-size;
+    font-weight: $light-font-weight;
+    line-height: 2; // puts its baseline on the role's
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.25s ease-out;
+  }
+
+  .role:hover::after {
+    opacity: 1;
+    transition-duration: 0.1s;
+  }
+
   @media (prefers-reduced-motion: reduce) {
     table.clean td::before,
-    .role::before {
+    .role::before,
+    .role::after {
       transition: none !important;
     }
   }
