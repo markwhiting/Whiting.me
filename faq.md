@@ -25,5 +25,6 @@ It's fine to ask me what I will say about you. If there is any chance my letter 
 - [Ruth Whiting](http://ruthwhiting.com) is an artist and illustrator — and my sister.
 - [Bridget Whiting](https://bridget.whiting.me) is a puppeteer and mime — and also my sister.
 - [Bernard Whiting](https://phys.ufl.edu/people/faculty/bernard-whiting/) is a theoretical physics professor — and my father.
+- [Finn Morgan](https://dinaroozie.neocities.org) is a game developer and programming teacher — and my cousin.
 
 <!-- It's heavily inspired by sites from great people around the internet, especially [Scott Klemmer](https://d.ucsd.edu/srk/) and [Michael Bernstein](https://hci.stanford.edu/msb/). [Add an issue on Github](https://github.com/markwhiting/Whiting.me/issues/new) if you have a suggestion to improve it. -->
