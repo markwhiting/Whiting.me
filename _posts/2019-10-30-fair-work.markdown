@@ -7,7 +7,7 @@ image: /assets/fairwork.png
 
 While at [Stanford](https://hci.stanford.edu), [Grant Hugh](https://linkedin.com/in/grant-hugh), [Michael Bernstein](https://hci.stanford.edu/msb/) and I, released a mechanism to make it possible for Amazon Mechanical Turk requesters to pay workers a more fair wage by adding only one line of code to their tasks <a class="button smallCaps" href="https://hci.stanford.edu/publications/2019/fairwork/fairwork-hcomp2019.pdf">HCOMP'19</a>. Our paper was awarded an Honorable Mention!
 
-You can use the service by visiting [fairwork.stanford.edu](https://fairwork.stanford.edu), where you will get a line of code to include in your tasks on MTurk.
+The hosted service is no longer running, but the [Fair Work code is available on GitHub](https://github.com/StanfordHCI/fairwork).
 
  Below I've included the paper abstract:
 

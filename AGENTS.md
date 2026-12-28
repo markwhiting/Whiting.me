@@ -76,7 +76,7 @@ After any non-trivial change, run through this before handing the change back:
 ├── cv.html               # CV page (renders _data/CV.csv)
 ├── faq.md                # FAQ page
 ├── posts.html            # Post archive
-├── bib.html, chat.html, feedback.html, goals.html, meet.html, 404.html
+├── bib.html, chat.html, feedback.html, meet.html, 404.html
 ├── _posts/               # Blog posts: YYYY-MM-DD-title.markdown
 ├── _layouts/             # Page templates (default.html, post.html, ...)
 ├── _includes/            # Reusable partials

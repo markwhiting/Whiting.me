@@ -43,7 +43,7 @@ async function main() {
     const [heading, ...roles] = matches[0].split(/<div class="role"[^>]*>/).map(text)
     return { count: matches.length, heading, roles }
   }
-  const pareto = group("https://pareto.ai")
+  const pareto = group("https://web.archive.org/web/20261119192247/https://pareto.ai/")
   assert.equal(pareto.count, 1)
   assert.equal(pareto.heading, "2023–26 Pareto acquired by Arcfront")
   assert.deepEqual(pareto.roles, ["Chief Scientist 2025–26", "CTO 2025", "Advisor 2023–25"])
