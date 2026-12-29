@@ -5,7 +5,7 @@ permalink: /all
 ---
 
 <h1>Archive</h1>
-<table class="clean">
+<table class="clean archive">
   {% for post in site.posts %}
   <tr>
     <td class="left light small">
@@ -19,7 +19,10 @@ permalink: /all
     </td>
     <td class="row">
       <a href="{{ post.url }}" target="_self"
-        ><strong>{{ post.title }}</strong></a
+        ><strong>
+          {%- include post-image.html image=post.image icon=true -%}
+          {{ post.title | escape }}
+        </strong></a
       >
     </td>
   </tr>

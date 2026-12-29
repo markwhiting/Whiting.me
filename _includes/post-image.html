@@ -1,0 +1,16 @@
+{%- if include.image -%}
+  {%- comment -%}Prefer the editable vector on site. Keep the PNG for feeds and social previews.{%- endcomment -%}
+  {%- assign svg_path = include.image | replace: '.png', '.svg' -%}
+  {%- assign svg = site.static_files | where: 'path', svg_path | first -%}
+  {%- assign image_path = svg.path | default: include.image -%}
+  {%- if include.icon -%}
+    {%- assign icon_path = svg_path | replace_first: '/assets/', '/assets/post-icons/' -%}
+    {%- assign icon = site.static_files | where: 'path', icon_path | first -%}
+    {%- assign image_path = icon.path | default: image_path -%}
+  {%- endif -%}
+  <img
+    class="post-image"
+    src="{{ image_path | relative_url }}"
+    alt=""
+  />
+{%- endif -%}
