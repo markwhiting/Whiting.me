@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" color="#272b35">
+  <title>Samples from three layers of the same design space</title>
+  <style>@media (prefers-color-scheme: dark) { svg { color: #fff6e7; } }</style>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#80c1ca" stroke="none" d="M2 13L16 3 28 11 15 19Z"/>
+    <path d="M4 12l12-6 12 6-12 6ZM5 17l11 6 11-6M5 22l11 6 11-6"/>
+  </g>
+</svg>

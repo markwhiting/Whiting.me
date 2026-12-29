@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 200 200" color="#272b35">
+  <title>A little reward for giving feedback</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      svg { color: #fff6e7; }
+    }
+  </style>
+  <g fill-opacity=".77">
+    <path fill="#89b6dd" d="M23 66C35 36 66 48 93 34 116 23 141 37 140 58 137 93 89 84 68 111Q47 132 29 111 13 95 23 66Z"/>
+    <path fill="#edc15d" d="M111 97C133 77 155 72 174 88 191 102 173 142 149 145Q93 154 111 97Z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M94 117L73 116 37 141 41 115C11 114 16 97 20 65 24 43 38 47 78 45S144 34 138 73"/>
+    <path d="M46 71L106 66M45 89L83 86"/>
+    <path d="M108 109C103 72 165 69 169 104 173 147 112 153 108 109M118 132L108 164 128 155 138 174 145 139M151 136L165 160 169 145 184 149 165 121M126 109L136 117 152 98"/>
+  </g>
+</svg>

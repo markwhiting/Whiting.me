@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" color="#272b35">
+  <title>A chess knight with a circuit for a mane</title>
+  <style>@media (prefers-color-scheme: dark) { svg { color: #fff6e7; } }</style>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#b193bc" stroke="none" d="M16 5C30 2 30 24 22 25L10 24Z"/>
+    <path d="M6 26h20M9 22q6-4 5-9l-8 3-2-4 8-6 2-3q10 4 9 19Z"/>
+    <circle cx="13" cy="9" r="1.3" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

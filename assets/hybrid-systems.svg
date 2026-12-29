@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 200 200" color="#272b35">
+  <title>A chess knight with a circuit for a mane</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      svg { color: #fff6e7; }
+    }
+  </style>
+  <g fill-opacity=".77">
+    <path fill="#8db79a" d="M54 147Q97 116 89 88L71 110 41 113 28 96 68 49 88 44 84 24Q115 38 117 86L102 145Z"/>
+    <circle cx="149" cy="44" r="12" fill="#b98bb5"/>
+    <circle cx="161" cy="80" r="12" fill="#d9b18a"/>
+    <circle cx="151" cy="116" r="12" fill="#89b6dd"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M53 146Q101 107 90 84L72 106 44 111 31 97 68 52 91 47 87 25Q122 38 118 90L121 143 53 146ZM54 146L41 161 137 160 121 143"/>
+    <path d="M47 94L51 90M75 59L86 58M105 65L127 44 149 44M108 80L161 80M108 102L126 116 151 116"/>
+    <circle cx="81" cy="69" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="149" cy="44" r="4" fill="currentColor" stroke="none"/>
+    <circle cx="161" cy="80" r="4" fill="currentColor" stroke="none"/>
+    <circle cx="151" cy="116" r="4" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" color="#272b35">
+  <title>Three tasks plotted in a shared space</title>
+  <style>@media (prefers-color-scheme: dark) { svg { color: #fff6e7; } }</style>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#86b499" stroke="none" d="M4 15h12v12H4z"/>
+    <path d="M10 4L3 15 17 15ZM19 18l9-1-1 9-9 1Z"/>
+    <circle cx="23" cy="9" r="5" stroke="none" fill="#e7ad54"/>
+  </g>
+</svg>

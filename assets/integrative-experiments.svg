@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 200 200" color="#272b35">
+  <title>Three layers of experiments with shared sample points</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      svg { color: #fff6e7; }
+    }
+  </style>
+  <g fill-opacity=".77">
+    <path fill="#83c2cb" d="M25 66L97 31 176 57 110 94Z"/>
+    <path fill="#d9b18a" d="M24 99 97 66 174 90 107 127Z"/>
+    <path fill="#ce819e" d="M24 132 98 100 172 125 106 163Z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 66L97 31 176 57 110 94Z"/>
+    <path d="M65 62L64 131M129 59L128 130M103 77L102 146" stroke-dasharray="2 8"/>
+    <circle cx="65" cy="62" r="4" fill="currentColor" stroke="none"/>
+    <circle cx="129" cy="59" r="4" fill="currentColor" stroke="none"/>
+    <circle cx="103" cy="77" r="4" fill="currentColor" stroke="none"/>
+    <circle cx="64" cy="131" r="3.2" fill="currentColor" stroke="none"/>
+    <circle cx="128" cy="130" r="3.2" fill="currentColor" stroke="none"/>
+    <circle cx="102" cy="146" r="3.2" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

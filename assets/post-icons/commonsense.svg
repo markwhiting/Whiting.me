@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" color="#272b35">
+  <title>The area of agreement between two voices</title>
+  <style>@media (prefers-color-scheme: dark) { svg { color: #fff6e7; } }</style>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="11.5" cy="14" r="8.5" fill="#8da4d8" stroke="none"/>
+    <circle cx="20.5" cy="18" r="9" fill="#ee9b80" fill-opacity=".86" stroke="none"/>
+    <path d="M8 16l6 5L25 10" stroke-width="2.5"/>
+  </g>
+</svg>

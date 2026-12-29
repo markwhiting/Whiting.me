@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" color="#272b35">
+  <title>Many hands contribute to a shared project</title>
+  <style>@media (prefers-color-scheme: dark) { svg { color: #fff6e7; } }</style>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#eaa1b5" stroke="none" d="M3 16Q6 3 17 11 25 16 16 25T3 16Z"/>
+    <path d="M11 28C10 22 6 22 4 15q0-4 3-2l4 4L9 7q0-4 3-2l3 9V5q2-4 4 0v9l3-7q3-2 3 1l-2 10q0 6-4 10"/>
+  </g>
+</svg>

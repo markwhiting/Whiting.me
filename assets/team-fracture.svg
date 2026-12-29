@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 200 200" color="#272b35">
+  <title>A team separated by a break in the page</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      svg { color: #fff6e7; }
+    }
+  </style>
+  <g fill-opacity=".77">
+    <path fill="#89b6dd" d="M94 28C1 40-3 159 87 172L77 130 105 105 74 76Z"/>
+    <path fill="#ef9b80" d="M110 28C208 42 197 157 103 172L94 133 122 106 91 76Z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M31 130C31 100 75 99 73 133M40 86C38 66 68 66 67 87S40 104 40 86"/>
+    <path d="M127 130C127 100 171 99 169 133M134 86C135 66 162 67 161 85S134 104 134 86"/>
+  </g>
+</svg>

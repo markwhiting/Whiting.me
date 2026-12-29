@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 200 200" color="#272b35">
+  <title>A balance between time and pay</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      svg { color: #fff6e7; }
+    }
+  </style>
+  <g fill-opacity=".77">
+    <path fill="#83c2cb" d="M15 92C17 56 60 61 67 81 76 111 62 126 40 123Q12 122 15 92Z"/>
+    <path fill="#edc15d" d="M130 80C143 64 180 66 187 99 193 132 156 143 138 130S115 95 130 80Z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 61Q98 55 170 58M100 44L97 154M66 161Q97 147 132 160"/>
+    <path d="M47 61L16 112 78 114 47 61ZM16 112Q43 151 78 114M150 58L121 112 182 111 150 58ZM121 112Q151 148 182 111"/>
+    <path d="M61 98C63 117 32 118 32 99 30 79 61 77 61 98L61 99M46 89L46 99 53 102M138 103L164 102M141 95L159 94M145 87L156 87"/>
+    <circle cx="100" cy="58" r="5" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" color="#272b35">
+  <title>A balance between time and pay</title>
+  <style>@media (prefers-color-scheme: dark) { svg { color: #fff6e7; } }</style>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="23" cy="17" r="6.3" fill="#efc367" stroke="none"/>
+    <path d="M16 5v21m-5 0h10M6 9l20-2M8 9l-5 10h10ZM24 8l-5 10h10Z"/>
+  </g>
+</svg>

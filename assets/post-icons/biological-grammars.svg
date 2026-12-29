@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" color="#272b35">
+  <title>A branching vessel and its corresponding tree</title>
+  <style>@media (prefers-color-scheme: dark) { svg { color: #fff6e7; } }</style>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#8cc2a7" stroke="none" d="M8 20Q7 9 20 5T27 17Q24 25 8 20Z"/>
+    <path d="M16 27Q16 15 5 10M16 21Q15 12 24 7M16 20Q21 15 27 16M11 15L10 6"/>
+    <path d="M5 10h.1M10 6h.1M24 7h.1M27 16h.1" stroke-width="4"/>
+  </g>
+</svg>

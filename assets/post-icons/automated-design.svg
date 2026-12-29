@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" color="#272b35">
+  <title>A single edge grows into a geometric structure</title>
+  <style>@media (prefers-color-scheme: dark) { svg { color: #fff6e7; } }</style>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#b7a7dd" stroke="none" d="M4 26L14 4 26 26Z"/>
+    <path d="M5 23L18 6 27 23Z"/>
+    <path stroke-width="5" d="M5 23h.1M18 6h.1M27 23h.1"/>
+  </g>
+</svg>

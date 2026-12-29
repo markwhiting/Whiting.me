@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" color="#272b35">
+  <title>A human and a machine considering the same idea</title>
+  <style>@media (prefers-color-scheme: dark) { svg { color: #fff6e7; } }</style>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#72bdaf" stroke="none" d="M3 16Q2 7 14 9T26 20Q25 27 12 26T3 16"/>
+    <path d="M5 16Q5 10 10 10H22Q27 10 27 15L26 22Q26 25 21 25L10 24Q5 24 5 20ZM16 10L18 5"/>
+    <circle cx="18" cy="5" r="2.2" fill="#f2bd68"/>
+    <path stroke-width="2.6" d="M11 16v2m9-2v2"/>
+  </g>
+</svg>

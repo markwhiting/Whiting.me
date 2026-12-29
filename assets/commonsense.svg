@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 200 200" color="#272b35">
+  <title>The small area where two voices agree</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      svg { color: #fff6e7; }
+    }
+  </style>
+  <g fill-opacity=".77">
+    <path fill="#899eda" d="M48 124L21 148 30 112C-4 74 39 35 77 46S134 87 104 116Q89 131 48 124Z"/>
+    <path fill="#ef9b80" d="M144 144L173 160 166 131C204 91 152 53 112 67 47 88 75 154 144 144Z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M39 117Q5 94 32 66M111 68C148 54 186 78 178 113M89 100L98 108 114 87"/>
+    <circle cx="41" cy="87" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="53" cy="87" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="65" cy="87" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="134" cy="109" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="146" cy="109" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="158" cy="109" r="3" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

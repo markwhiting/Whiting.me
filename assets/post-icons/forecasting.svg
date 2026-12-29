@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" color="#272b35">
+  <title>A forecast fans out and the outcome takes its own course</title>
+  <style>@media (prefers-color-scheme: dark) { svg { color: #fff6e7; } }</style>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#b7a4d8" stroke="none" d="M10 17Q26-3 28 10L26 25Z"/>
+    <path d="M3 23l7-9 5 4 11-11m-6 0h6v6"/>
+    <circle cx="23" cy="23" r="2.4" stroke="none" fill="#de8867"/>
+  </g>
+</svg>

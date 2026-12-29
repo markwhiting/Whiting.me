@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 200 200" color="#272b35">
+  <title>Many hands contribute to a shared project</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      svg { color: #fff6e7; }
+    }
+  </style>
+  <g fill-opacity=".77">
+    <path fill="#e6a6ba" d="M21 88C16 65 54 33 76 66S52 103 52 135Q48 170 25 145C9 129 24 114 21 88Z"/>
+    <path fill="#b1cf80" d="M120 93C130 67 161 65 175 85S180 146 145 151Q98 152 120 93Z"/>
+    <circle cx="105" cy="56" r="24" fill="#89b6dd"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-13 48L-14 26Q-29 8-31-3C-32-10-27-11-23-6L-13 5-20-28C-21-36-15-38-12-31L-5-9-7-43C-8-51 0-52 1-44L4-11 8-40C9-47 16-46 16-39L13-7 20-26C23-33 28-30 27-24L22 5Q21 19 11 26L11 48" transform="translate(42 119) rotate(-14) scale(.86)"/>
+    <path d="M-13 48L-14 26Q-29 8-31-3C-32-10-27-11-23-6L-13 5-20-28C-21-36-15-38-12-31L-5-9-7-43C-8-51 0-52 1-44L4-11 8-40C9-47 16-46 16-39L13-7 20-26C23-33 28-30 27-24L22 5Q21 19 11 26L11 48" transform="translate(101 76) rotate(6)"/>
+    <path d="M-13 48L-14 26Q-29 8-31-3C-32-10-27-11-23-6L-13 5-20-28C-21-36-15-38-12-31L-5-9-7-43C-8-51 0-52 1-44L4-11 8-40C9-47 16-46 16-39L13-7 20-26C23-33 28-30 27-24L22 5Q21 19 11 26L11 48" transform="translate(153 125) rotate(18) scale(-.83 .83)"/>
+  </g>
+</svg>

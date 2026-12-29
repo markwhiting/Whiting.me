@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" color="#272b35">
+  <title>Two readings of the same message</title>
+  <style>@media (prefers-color-scheme: dark) { svg { color: #fff6e7; } }</style>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#ecc669" stroke="none" d="M3 16C2 2 19 1 18 15S3 27 3 16"/>
+    <path d="M16 5C30 4 33 22 20 23L12 28l1-5C1 22 1 6 16 5ZM13 12c1-5 9-3 6 1l-3 3"/>
+    <circle cx="16" cy="19.5" r="1.1" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

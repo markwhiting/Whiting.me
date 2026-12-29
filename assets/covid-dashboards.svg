@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 200 200" color="#272b35">
+  <title>A journey across a folded map</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      svg { color: #fff6e7; }
+    }
+  </style>
+  <g fill-opacity=".77">
+    <path fill="#8db79a" d="M22 75L72 50 75 148 21 168Z"/>
+    <path fill="#83c2cb" d="M17 94C66 148 103 56 140 105Q157 133 181 134L178 151C135 150 142 92 102 110Q39 144 17 110Z"/>
+    <path fill="#d38a6e" d="M103 49C103 19 142 12 157 34 181 66 140 86 130 98Q100 67 103 49Z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 77L69 59 108 73M154 67L178 56 175 146 123 163 71 146 21 165 24 77M69 60L71 146M121 119L123 163"/>
+    <path d="M135 99C127 80 102 69 110 46 119 17 165 25 159 55Q157 65 135 99Z"/>
+    <circle cx="135" cy="53" r="8" fill="currentColor" stroke="none"/>
+    <path d="M43 136C84 155 84 82 130 105" stroke-dasharray="2 8"/>
+    <circle cx="43" cy="136" r="4.4" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

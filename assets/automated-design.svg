@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 200 200" color="#272b35">
+  <title>A single edge grows into a geometric structure</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      svg { color: #fff6e7; }
+    }
+  </style>
+  <g fill-opacity=".77">
+    <path fill="#ad9ed6" d="M27 60C47 33 86 57 74 94S62 159 27 139Q4 120 27 60Z"/>
+    <path fill="#b5bf71" d="M110 87Q129 32 161 59C186 82 192 133 158 150S95 134 110 87Z"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M29 118L60 72M77 98L103 97M95 88L103 97 95 106"/>
+    <path d="M111 128L142 57 180 115 111 128 159 146 180 115M142 57L159 146"/>
+    <circle cx="29" cy="118" r="5" fill="currentColor" stroke="none"/>
+    <circle cx="60" cy="72" r="5" fill="currentColor" stroke="none"/>
+    <circle cx="111" cy="128" r="5" fill="currentColor" stroke="none"/>
+    <circle cx="142" cy="57" r="5" fill="currentColor" stroke="none"/>
+    <circle cx="180" cy="115" r="5" fill="currentColor" stroke="none"/>
+    <circle cx="159" cy="146" r="5" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

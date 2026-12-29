@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" color="#272b35">
+  <title>Three collaborators following a tangled thread</title>
+  <style>@media (prefers-color-scheme: dark) { svg { color: #fff6e7; } }</style>
+  <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="9" cy="18" r="6.7" stroke="none" fill="#b4a4d9"/>
+    <circle cx="22" cy="17" r="6" stroke="none" fill="#78b6c6"/>
+    <path d="M4 25q3-10 12-5 9-6 12 4M7 16a3 3 0 1 1 5-3 3 3 0 0 1-5 3M20 12a3 3 0 1 1 4 4 3 3 0 0 1-4-4"/>
+    <path stroke="#d99c26" d="M15 4l2 6m-4-2 6-2"/>
+  </g>
+</svg>
